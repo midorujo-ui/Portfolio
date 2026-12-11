@@ -1,0 +1,29 @@
+@import "tailwindcss";
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #41413f;
+  background: #ffffff;
+  font-synthesis: none;
+  --paper: #ffffff;
+  --stone: #dae3ce;
+  --placeholder: #ff0800;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline-offset: 4px;
+}
