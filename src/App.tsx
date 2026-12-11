@@ -167,6 +167,25 @@ useEffect(() => {
     </section>
   ))}
 </div>
+       <section className="modeling" aria-labelledby="modeling-title">
+        <div className="modeling-feature">
+          <Artwork name="modelingFeature" />
+          <div className="modeling-copy">
+            <Artwork name="modelingDetail" className="modeling-detail" />
+            <h2 id="modeling-title">3D Modeling</h2>
+            <p>
+            3D environments, characters,<br />
+            poster design, modeling, rigging<br />
+            and animation.
+          </p>
+          </div>
+        </div>
+        <div className="modeling-gallery">
+          <Artwork name="modelOne" />
+          <Artwork name="modelTwo" />
+          <Artwork name="modelThree" />
+        </div>
+      </section>
 
       <div className="editorial">
         <section className="manga" aria-labelledby="manga-title">
@@ -206,30 +225,7 @@ useEffect(() => {
           ) : <span>phone</span>}
         </div>
       </footer>
-      <section
-  className="mx-auto w-[76%] py-16"
-  aria-labelledby="demo-title"
->
-  <h2 id="demo-title"  data-reveal="left">Lock In</h2>
-
-  <iframe
-    src="https://midorujo-ui.github.io/Lock-In-/"
-    title="lockin"
-    className="mt-6 block aspect-video w-full border-0"
-    loading="lazy"
-    allowFullScreen
-  />
-
-  <a
-    href="https://midorujo-ui.github.io/Lock-In-/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="mt-4 inline-block underline"
-  >
-    Open sketch in a new tab
-  </a>
-</section>
-    </main>
+      
+  </main>
   )
-
 }
